@@ -1,0 +1,26 @@
+# AbFlowment-opt (Stage 2, R3 @ 30000) on the 25 screened contexts.
+# This produced the AbFlowment-opt row of Table 1 and the 30k row of Table 2.
+# num_steps/solver are stated explicitly: see sampling/README.md on why the
+# config values were ignored before the fix. 200 RK4 steps = 800 NFE.
+mode: single_cdr
+model:
+  checkpoint: ../../checkpoints/stage2_30k.pt
+sampling:
+  seed: 2026
+  sample_structure: true
+  sample_sequence: true
+  cdrs: [H_CDR3]
+  num_samples: 10
+  num_steps: 200
+  solver: rk4
+  # source_prior: false is the default and is what every reported number used.
+  # Setting it true makes inference draw from the same source the model was
+  # trained with; measured on these 25 contexts that lowers Fnat_H3.
+dataset:
+  test:
+    type: sabdab
+    summary_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/sabdab_summary_all.tsv
+    chothia_dir: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/all_structures/chothia
+    processed_dir: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/processed
+    split: custom
+    id_list_path: ../../splits/clean25.idx

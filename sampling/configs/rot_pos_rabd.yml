@@ -1,0 +1,19 @@
+mode: single_cdr
+model:
+  checkpoint: /home/jovyan/nca_fmAb_prior/diffab_cohesive_embed/logs_prior_ablation_v3/prior_rot_pos_2026_06_22__11_06_05_prior_rot_pos/checkpoints/100000.pt
+sampling:
+  seed: 2026
+  sample_structure: true
+  sample_sequence: true
+  cdrs: [H_CDR3]
+  num_samples: 10
+  num_steps: 100
+  solver: euler
+dataset:
+  test:
+    type: sabdab
+    summary_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/sabdab_summary_all.tsv
+    chothia_dir: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/all_structures/chothia
+    processed_dir: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/processed
+    split: custom
+    id_list_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/benchmarks/rabd/RAbD_test_usable58.idx

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+*.pt
+!checkpoints/*.pt
+# The rotation bank and the germline marginals are data the code loads at runtime.
+!src/abflowment/data_priors/*.pt
+samples/
+*_relax_*/
+*.log
+paper_sac/

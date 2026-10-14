@@ -1,0 +1,889 @@
+{
+ "generated": "2026-10-07",
+ "script": "/home/jovyan/acm_sac/github_release/abflowment/preprocessing/derive_h3_dup_subsets.py",
+ "base": "rabd58",
+ "n_base": 58,
+ "definition": "clean = rabd58 context whose native CDR-H3 string does not appear anywhere in the reconstructed Stage-1 train split under a different PDB ID",
+ "train_split_size": 9508,
+ "test_antigens": [
+  "cd27 antigen",
+  "hiv-1 envelope glycoprotein gp160",
+  "influenza a virus",
+  "mers s",
+  "sars-cov-2 receptor binding domain"
+ ],
+ "n_test_relevant_clusters": 10,
+ "clean": [
+  "1fe8_H_L_A",
+  "1iqd_B_A_C",
+  "1osp_H_L_O",
+  "1uj3_B_A_C",
+  "2adf_H_L_A",
+  "2cmr_H_L_A",
+  "2ghw_B_b_A",
+  "2xqy_G_L_A",
+  "2ypv_H_L_A",
+  "3bn9_D_C_B",
+  "3k2u_H_L_A",
+  "3l95_B_A_X",
+  "3rkd_H_L_A",
+  "3s35_H_L_X",
+  "4cmh_B_C_A",
+  "4dtg_H_L_K",
+  "4fqj_H_L_A",
+  "4ki5_E_F_M",
+  "4qci_B_A_D",
+  "4ydk_H_L_G",
+  "5d96_J_I_D",
+  "5en2_A_B_C",
+  "5j13_C_B_A",
+  "5l6y_H_L_C",
+  "5nuz_A_B_C"
+ ],
+ "dup": [
+  "1a14_H_L_N",
+  "1a2y_B_A_C",
+  "1ic7_H_L_Y",
+  "1n8z_B_A_C",
+  "1ncb_H_L_N",
+  "2b2x_H_L_A",
+  "2dd8_H_L_S",
+  "2vxt_H_L_I",
+  "2xwt_A_B_C",
+  "3cx5_J_K_E",
+  "3h3b_c_C_B",
+  "3hi6_X_Y_B",
+  "3mxw_H_L_A",
+  "3nid_H_L_AD",
+  "3o2d_H_L_A",
+  "3uzq_A_a_B",
+  "3w9e_A_B_C",
+  "4dvr_H_L_G",
+  "4etq_H_L_C",
+  "4ffv_D_C_B",
+  "4g6j_H_L_A",
+  "4g6m_H_L_A",
+  "4h8w_H_L_G",
+  "4lvn_C_B_A",
+  "4ot1_H_L_A",
+  "4xnq_B_A_D",
+  "5b8c_B_A_C",
+  "5bv7_C_B_A",
+  "5d93_C_B_A",
+  "5f9o_H_L_G",
+  "5ggs_A_B_Z",
+  "5hi4_H_L_A",
+  "5mes_H_L_A"
+ ],
+ "detail": {
+  "1a14_H_L_N": {
+   "h3": "SGGSYRYDGGFDY",
+   "len": 13,
+   "n_dup_entries": 4,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "1nma_H_L_N",
+    "1nmb_H_L_N",
+    "1nmc_B_C_A",
+    "1nmc_H_L_N"
+   ]
+  },
+  "1a2y_B_A_C": {
+   "h3": "ERDYRLDY",
+   "len": 8,
+   "n_dup_entries": 21,
+   "n_dup_pdbs": 19,
+   "dup_entries": [
+    "1a7n_H_L_",
+    "1a7o_H_L_",
+    "1a7p_H_L_",
+    "1a7q_H_L_",
+    "1a7r_H_L_",
+    "1bvk_B_A_C",
+    "1bvk_E_D_F",
+    "1bvl_A_B_",
+    "1bvl_C_D_",
+    "1cic_D_C_",
+    "1dvf_B_A_",
+    "1fdl_H_L_Y",
+    "1g7h_B_A_C",
+    "1g7i_B_A_C",
+    "1g7j_B_A_C",
+    "1g7l_B_A_C",
+    "1g7m_B_A_C",
+    "1kip_B_A_C",
+    "1kir_B_A_C",
+    "1vfa_B_A_",
+    "1vfb_B_A_C"
+   ]
+  },
+  "1fe8_H_L_A": {
+   "h3": "NYYGMDY",
+   "len": 7,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "1ic7_H_L_Y": {
+   "h3": "WAGDY",
+   "len": 5,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "1ic5_H_L_Y"
+   ]
+  },
+  "1iqd_B_A_C": {
+   "h3": "PDPDAFDI",
+   "len": 8,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "1n8z_B_A_C": {
+   "h3": "WGGDGFYAMDY",
+   "len": 11,
+   "n_dup_entries": 38,
+   "n_dup_pdbs": 29,
+   "dup_entries": [
+    "1fvc_B_A_",
+    "1fvc_D_C_",
+    "1fve_B_A_",
+    "1fve_D_C_",
+    "3b9v_A__",
+    "3b9v_C__",
+    "3bdy_H_L_V",
+    "3be1_H_L_A",
+    "4hjg_B_A_HE",
+    "4hkz_B_A_HE",
+    "4ioi_B_A_HE",
+    "4ub0_H_L_",
+    "5tdn_D_C_",
+    "5tdo_D_C_",
+    "5tdp_D_C_",
+    "5u3d_B_A_E",
+    "5u5f_B_A_CE",
+    "5u5m_B_A_CE",
+    "5u6a_B_A_CE",
+    "5xhf_B_A_",
+    "5xhf_D_C_",
+    "5xhg_B_A_",
+    "5xhg_D_C_",
+    "6b9y_B_A_CE",
+    "6b9z_B_A_CE",
+    "6bae_B_A_CE",
+    "6bah_B_A_CE",
+    "6bgt_B_A_C",
+    "6bhz_H_L_",
+    "6bi0_H_L_",
+    "6bi2_H_L_",
+    "6bi2_I_M_",
+    "7kbp_A_a_",
+    "7kbp_B_b_",
+    "7kbp_C_c_",
+    "7kbp_D_d_",
+    "7mn8_D_C_B",
+    "7pkl_H__"
+   ]
+  },
+  "1ncb_H_L_N": {
+   "h3": "GEDNFGSLSDY",
+   "len": 11,
+   "n_dup_entries": 3,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "1nca_H_L_N",
+    "1ncc_H_L_N",
+    "1ncd_H_L_N"
+   ]
+  },
+  "1osp_H_L_O": {
+   "h3": "SRDYYGSSGFAF",
+   "len": 12,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "1uj3_B_A_C": {
+   "h3": "DSGYAMDY",
+   "len": 8,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "2adf_H_L_A": {
+   "h3": "DNPYYALDY",
+   "len": 9,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "2b2x_H_L_A": {
+   "h3": "GFGDGGYFDV",
+   "len": 10,
+   "n_dup_entries": 3,
+   "n_dup_pdbs": 2,
+   "dup_entries": [
+    "1mhp_H_L_A",
+    "1mhp_X_Y_B",
+    "3eot_H_L_"
+   ]
+  },
+  "2cmr_H_L_A": {
+   "h3": "DNPTLLGSDY",
+   "len": 10,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "2dd8_H_L_S": {
+   "h3": "DTVMGGMDV",
+   "len": 9,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "2g75_A_B_",
+    "2g75_C_D_"
+   ]
+  },
+  "2ghw_B_b_A": {
+   "h3": "DRSYYLDY",
+   "len": 8,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "2vxt_H_L_I": {
+   "h3": "GLRF",
+   "len": 4,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "2vxu_H_L_",
+    "2vxu_I_M_"
+   ]
+  },
+  "2xqy_G_L_A": {
+   "h3": "LGYVYGFDY",
+   "len": 9,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "2xwt_A_B_C": {
+   "h3": "LDWNYNPLRY",
+   "len": 10,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "7xw7_A_B_R"
+   ]
+  },
+  "2ypv_H_L_A": {
+   "h3": "DYYGSSYFDY",
+   "len": 10,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3bn9_D_C_B": {
+   "h3": "PYLTYPQRRGPQNVSPFDN",
+   "len": 19,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3cx5_J_K_E": {
+   "h3": "SEYYSVTGYAMDY",
+   "len": 13,
+   "n_dup_entries": 9,
+   "n_dup_pdbs": 7,
+   "dup_entries": [
+    "1ezv_X_Y_E",
+    "1kb9_J_K_E",
+    "1kyo_J_K_E",
+    "1kyo_U_V_P",
+    "1p84_J_K_E",
+    "2ibz_X_Y_E",
+    "3cxh_J_K_E",
+    "3cxh_U_V_P",
+    "4pd4_J_K_E"
+   ]
+  },
+  "3h3b_c_C_B": {
+   "h3": "SGNYEEYAMDY",
+   "len": 11,
+   "n_dup_entries": 5,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "2gjj_a_A_",
+    "2gjj_b_B_",
+    "6j71_B_b_A",
+    "6zqk_B__",
+    "6zqk_D__"
+   ]
+  },
+  "3hi6_X_Y_B": {
+   "h3": "SYDFWSNAFDI",
+   "len": 11,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "3hi5_H_L_"
+   ]
+  },
+  "3k2u_H_L_A": {
+   "h3": "WWAWPAFDY",
+   "len": 9,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3l95_B_A_X": {
+   "h3": "GSGFRWVMDY",
+   "len": 10,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3mxw_H_L_A": {
+   "h3": "DWERGDFFDY",
+   "len": 10,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "3mxv_H_L_"
+   ]
+  },
+  "3nid_H_L_AD": {
+   "h3": "PLYDYYAMDY",
+   "len": 10,
+   "n_dup_entries": 81,
+   "n_dup_pdbs": 45,
+   "dup_entries": [
+    "2vc2_H_L_A",
+    "2vdk_H_L_A",
+    "2vdl_H_L_A",
+    "2vdm_H_L_A",
+    "2vdn_H_L_A",
+    "2vdo_H_L_A",
+    "2vdp_H_L_A",
+    "2vdq_H_L_A",
+    "2vdr_H_L_A",
+    "3nif_E_F_C",
+    "3nif_H_L_AD",
+    "3nig_E_F_C",
+    "3nig_H_L_AD",
+    "3t3m_E_F_C",
+    "3t3m_H_L_AD",
+    "3t3p_E_F_C",
+    "3t3p_H_L_AD",
+    "3zdx_E_F_C",
+    "3zdx_H_L_AD",
+    "3zdy_E_F_C",
+    "3zdy_H_L_AD",
+    "3zdz_E_F_C",
+    "3zdz_H_L_AD",
+    "3ze0_E_F_C",
+    "3ze0_H_L_AD",
+    "3ze1_E_F_C",
+    "3ze1_H_L_AD",
+    "3ze2_E_F_A",
+    "3ze2_H_L_C",
+    "4z7n_E_F_C",
+    "4z7n_H_L_AD",
+    "4z7o_E_F_C",
+    "4z7o_H_L_AD",
+    "4z7q_E_F_C",
+    "4z7q_H_L_AD",
+    "5hdb_E_F_C",
+    "5hdb_H_L_A",
+    "7l8p_E_F_C",
+    "7l8p_H_L_A",
+    "7tct_E_F_C",
+    "7tct_H_L_A",
+    "7td8_E_F_C",
+    "7td8_H_L_A",
+    "7tho_E_F_C",
+    "7tho_H_L_A",
+    "7tmz_E_F_C",
+    "7tmz_H_L_A",
+    "7tpd_E_F_C",
+    "7tpd_H_L_A",
+    "7u60_E_F_C",
+    "7u60_H_L_A",
+    "7u9f_E_F_C",
+    "7u9f_H_L_A",
+    "7u9v_E_F_C",
+    "7u9v_H_L_A",
+    "7ubr_E_F_C",
+    "7ubr_H_L_A",
+    "7ucy_E_F_C",
+    "7ucy_H_L_A",
+    "7udg_E_F_C",
+    "7udg_H_L_A",
+    "7udh_E_F_C",
+    "7udh_H_L_A",
+    "7ue0_E_F_C",
+    "7ue0_H_L_A",
+    "7ufh_E_F_C",
+    "7ufh_H_L_A",
+    "7uh8_E_F_C",
+    "7uh8_H_L_A",
+    "7uje_E_F_C",
+    "7uje_H_L_A",
+    "7ujk_E_F_C",
+    "7ujk_H_L_A",
+    "7uk9_E_F_C",
+    "7uk9_H_L_A",
+    "7uko_E_F_C",
+    "7uko_H_L_A",
+    "7ukp_E_F_C",
+    "7ukp_H_L_A",
+    "7ukt_E_F_C",
+    "7ukt_H_L_A"
+   ]
+  },
+  "3o2d_H_L_A": {
+   "h3": "EKDNYATGAWFAY",
+   "len": 13,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "7t0r_C_B_D",
+    "7t0r_H_L_A"
+   ]
+  },
+  "3rkd_H_L_A": {
+   "h3": "IKSVITTGDYALDY",
+   "len": 14,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3s35_H_L_X": {
+   "h3": "HDGTNFDY",
+   "len": 8,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "3uzq_A_a_B": {
+   "h3": "PWTFGGGT",
+   "len": 8,
+   "n_dup_entries": 5,
+   "n_dup_pdbs": 4,
+   "dup_entries": [
+    "1x9q_a_A_",
+    "3esu_F_f_",
+    "3etb_F_f_J",
+    "3etb_H_h_L",
+    "3uze_A_a_C"
+   ]
+  },
+  "3w9e_A_B_C": {
+   "h3": "DLTTLTSYNWWDL",
+   "len": 13,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "3w9d_A_B_",
+    "3w9d_C_D_"
+   ]
+  },
+  "4cmh_B_C_A": {
+   "h3": "GDYYGSNSLDY",
+   "len": 11,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "4dtg_H_L_K": {
+   "h3": "LGGYDEGDAMDS",
+   "len": 12,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "4dvr_H_L_G": {
+   "h3": "DPWELNAFNV",
+   "len": 10,
+   "n_dup_entries": 4,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "1rz7_H_L_",
+    "3jwd_H_L_A",
+    "3jwd_P_O_B",
+    "3jwo_H_L_A"
+   ]
+  },
+  "4etq_H_L_C": {
+   "h3": "SNYRYDYFDV",
+   "len": 10,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "4ebq_H_L_"
+   ]
+  },
+  "4ffv_D_C_B": {
+   "h3": "FRDVFFDV",
+   "len": 8,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "4ffw_D_C_B",
+    "4ffw_H_L_A"
+   ]
+  },
+  "4fqj_H_L_A": {
+   "h3": "DVQYSGSYLGAYYFDY",
+   "len": 16,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "4g6j_H_L_A": {
+   "h3": "DLRTGPFDY",
+   "len": 9,
+   "n_dup_entries": 6,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "4g5z_H_L_",
+    "5bvj_B_A_",
+    "5bvj_D_C_",
+    "5bvj_F_E_",
+    "5bvj_H_G_",
+    "5bvp_H_L_I"
+   ]
+  },
+  "4g6m_H_L_A": {
+   "h3": "NRYDPPWFVD",
+   "len": 10,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "4g6k_H_L_"
+   ]
+  },
+  "4h8w_H_L_G": {
+   "h3": "DLRLGGGSDY",
+   "len": 10,
+   "n_dup_entries": 6,
+   "n_dup_pdbs": 2,
+   "dup_entries": [
+    "3tnn_A_B_",
+    "3tnn_C_D_",
+    "3tnn_E_F_",
+    "3tnn_H_L_",
+    "5w4l_F_I_A",
+    "5w4l_H_L_G"
+   ]
+  },
+  "4ki5_E_F_M": {
+   "h3": "TSYYFGSSYDFDV",
+   "len": 13,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "4lvn_C_B_A": {
+   "h3": "YRYDGQWVFDD",
+   "len": 11,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "4lvo_C_B_A"
+   ]
+  },
+  "4ot1_H_L_A": {
+   "h3": "DGAKTVSNSGLSLLYYHNRLDA",
+   "len": 22,
+   "n_dup_entries": 3,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "7kdd_D_E_A",
+    "7kdd_F_G_B",
+    "7kdd_H_I_C"
+   ]
+  },
+  "4qci_B_A_D": {
+   "h3": "HPYWYGGQLDL",
+   "len": 11,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "4xnq_B_A_D": {
+   "h3": "VALFDILTGGWFDP",
+   "len": 14,
+   "n_dup_entries": 5,
+   "n_dup_pdbs": 3,
+   "dup_entries": [
+    "4gsd_H_L_",
+    "4xnm_B_A_D",
+    "4xnm_H_L_C",
+    "4xrc_B_A_D",
+    "4xrc_H_L_C"
+   ]
+  },
+  "4ydk_H_L_G": {
+   "h3": "VTFYHEGSGYYYRAGNYFDS",
+   "len": 20,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "5b8c_B_A_C": {
+   "h3": "RDYRFDMGFDY",
+   "len": 11,
+   "n_dup_entries": 4,
+   "n_dup_pdbs": 2,
+   "dup_entries": [
+    "5dk3_B_A_",
+    "5dk3_G_F_",
+    "5jxe_D_C_B",
+    "5jxe_G_F_A"
+   ]
+  },
+  "5bv7_C_B_A": {
+   "h3": "EGAAVRSFYYSYYGMDV",
+   "len": 17,
+   "n_dup_entries": 4,
+   "n_dup_pdbs": 2,
+   "dup_entries": [
+    "4xwg_H_L_A",
+    "4xx1_E_G_B",
+    "4xx1_H_L_A",
+    "4xx1_M_O_J"
+   ]
+  },
+  "5d93_C_B_A": {
+   "h3": "SEDWFAY",
+   "len": 7,
+   "n_dup_entries": 2,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "6hf1_C_B_A",
+    "6hf1_F_E_D"
+   ]
+  },
+  "5d96_J_I_D": {
+   "h3": "DSMDPGSFAY",
+   "len": 10,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "5en2_A_B_C": {
+   "h3": "RRVYYGSNYIYALDY",
+   "len": 15,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "5f9o_H_L_G": {
+   "h3": "NVGTAGSLLHYDH",
+   "len": 13,
+   "n_dup_entries": 1,
+   "n_dup_pdbs": 1,
+   "dup_entries": [
+    "5f96_H_L_G"
+   ]
+  },
+  "5ggs_A_B_Z": {
+   "h3": "RDYRFDMGFDY",
+   "len": 11,
+   "n_dup_entries": 4,
+   "n_dup_pdbs": 2,
+   "dup_entries": [
+    "5dk3_B_A_",
+    "5dk3_G_F_",
+    "5jxe_D_C_B",
+    "5jxe_G_F_A"
+   ]
+  },
+  "5hi4_H_L_A": {
+   "h3": "DLIHGVTRN",
+   "len": 9,
+   "n_dup_entries": 10,
+   "n_dup_pdbs": 5,
+   "dup_entries": [
+    "2vxs_H_L_B",
+    "2vxs_I_M_A",
+    "2vxs_J_N_D",
+    "2vxs_K_O_C",
+    "5hhv_H_L_A",
+    "5hhx_H_L_A",
+    "5hi3_C_D_A",
+    "5hi3_H_L_B",
+    "5hi5_C_D_A",
+    "5hi5_H_L_B"
+   ]
+  },
+  "5j13_C_B_A": {
+   "h3": "APQWELVHEAFDI",
+   "len": 13,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "5l6y_H_L_C": {
+   "h3": "DSSSSWARWFFDL",
+   "len": 13,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  },
+  "5mes_H_L_A": {
+   "h3": "QVGATWAFDI",
+   "len": 10,
+   "n_dup_entries": 14,
+   "n_dup_pdbs": 9,
+   "dup_entries": [
+    "5mev_H_L_A",
+    "6qb3_X_x_A",
+    "6qb4_X_x_A",
+    "6qb6_H_L_A",
+    "6qb9_A_a_",
+    "6qb9_X_x_",
+    "6qbc_H_L_",
+    "6qf6_A_a_",
+    "6qf6_B_b_",
+    "6qf6_C_c_",
+    "6qf6_D_d_",
+    "6qf9_A_a_",
+    "6qf9_B_b_",
+    "6qfc_B_b_A"
+   ]
+  },
+  "5nuz_A_B_C": {
+   "h3": "RNTLTGDYFDY",
+   "len": 11,
+   "n_dup_entries": 0,
+   "n_dup_pdbs": 0,
+   "dup_entries": []
+  }
+ },
+ "stage2_pool_dup": {
+  "1a14_H_L_N": [
+   "1nma_H_L_N",
+   "1nmb_H_L_N",
+   "1nmc_B_C_A",
+   "1nmc_H_L_N"
+  ],
+  "1a2y_B_A_C": [
+   "1g7m_B_A_C"
+  ],
+  "1ic7_H_L_Y": [
+   "1ic5_H_L_Y"
+  ],
+  "1n8z_B_A_C": [
+   "3bdy_H_L_V",
+   "3be1_H_L_A",
+   "4hjg_B_A_HE",
+   "4hkz_B_A_HE",
+   "4ioi_B_A_HE",
+   "5u3d_B_A_E",
+   "5u5f_B_A_CE",
+   "5u5m_B_A_CE",
+   "5u6a_B_A_CE",
+   "6b9y_B_A_CE",
+   "6b9z_B_A_CE",
+   "6bae_B_A_CE",
+   "6bah_B_A_CE",
+   "6bgt_B_A_C"
+  ],
+  "1ncb_H_L_N": [
+   "1nca_H_L_N",
+   "1ncc_H_L_N"
+  ],
+  "2b2x_H_L_A": [
+   "1mhp_H_L_A",
+   "1mhp_X_Y_B"
+  ],
+  "2xwt_A_B_C": [
+   "7xw7_A_B_R"
+  ],
+  "3cx5_J_K_E": [
+   "1kb9_J_K_E",
+   "1kyo_J_K_E",
+   "1p84_J_K_E",
+   "2ibz_X_Y_E"
+  ],
+  "3h3b_c_C_B": [
+   "6j71_B_b_A"
+  ],
+  "3nid_H_L_AD": [
+   "2vdk_H_L_A",
+   "2vdm_H_L_A",
+   "2vdq_H_L_A",
+   "2vdr_H_L_A",
+   "3nif_H_L_AD",
+   "3nig_E_F_C",
+   "3t3m_E_F_C",
+   "3t3p_E_F_C",
+   "3zdx_H_L_AD",
+   "3ze0_E_F_C",
+   "3ze1_E_F_C",
+   "4z7n_E_F_C",
+   "4z7o_E_F_C",
+   "4z7q_E_F_C",
+   "5hdb_E_F_C",
+   "7l8p_H_L_A",
+   "7tmz_E_F_C",
+   "7u60_H_L_A",
+   "7ubr_E_F_C",
+   "7ucy_E_F_C",
+   "7udg_E_F_C",
+   "7udh_E_F_C",
+   "7ue0_E_F_C",
+   "7ufh_E_F_C",
+   "7ufh_H_L_A",
+   "7uh8_E_F_C",
+   "7uje_E_F_C",
+   "7uko_E_F_C",
+   "7ukp_E_F_C",
+   "7ukp_H_L_A"
+  ],
+  "3o2d_H_L_A": [
+   "7t0r_C_B_D"
+  ],
+  "4dvr_H_L_G": [
+   "3jwd_H_L_A",
+   "3jwd_P_O_B",
+   "3jwo_H_L_A"
+  ],
+  "4ffv_D_C_B": [
+   "4ffw_D_C_B",
+   "4ffw_H_L_A"
+  ],
+  "4h8w_H_L_G": [
+   "5w4l_F_I_A"
+  ],
+  "4lvn_C_B_A": [
+   "4lvo_C_B_A"
+  ],
+  "4xnq_B_A_D": [
+   "4xnm_B_A_D"
+  ],
+  "5b8c_B_A_C": [
+   "5jxe_D_C_B",
+   "5jxe_G_F_A"
+  ],
+  "5d93_C_B_A": [
+   "6hf1_C_B_A",
+   "6hf1_F_E_D"
+  ],
+  "5ggs_A_B_Z": [
+   "5jxe_D_C_B",
+   "5jxe_G_F_A"
+  ],
+  "5mes_H_L_A": [
+   "5mev_H_L_A",
+   "6qb3_X_x_A",
+   "6qb4_X_x_A",
+   "6qfc_B_b_A"
+  ]
+ }
+}

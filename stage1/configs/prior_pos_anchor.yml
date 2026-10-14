@@ -1,0 +1,71 @@
+# Prior ablation v3 — position prior: CDR-H3 anchor centroid
+# RAbD58 leakage filter ENABLED. Sequence prior = mask (standard).
+model:
+  type: abflowment
+  res_feat_dim: 128
+  pair_feat_dim: 64
+  flow_matching:
+    sigma_min: 1.0e-4
+    t_min: 0.0
+    t_max: 1.0
+    use_kabsch: true
+    vel_net_opt:
+      num_layers: 6
+      time_embed_dim: 64
+    position_mean: [0.0, 0.0, 0.0]
+    position_scale: [10.0]
+    position_prior_mode: anchor
+    rotation_prior_mode: uniform
+    sequence_prior_mode: mask
+  train_structure: true
+  train_sequence: true
+  use_cohesiveness: false
+  use_liability: false
+
+train:
+  loss_weights:
+    rot: 1.0
+    pos: 1.0
+    seq: 1.0
+  max_iters: 100000
+  val_freq: 5000
+  batch_size: 16
+  seed: 2026
+  max_grad_norm: 100.0
+  optimizer:
+    type: adam
+    lr: 1.0e-4
+    weight_decay: 0.0
+    beta1: 0.9
+    beta2: 0.999
+  scheduler:
+    type: plateau
+    factor: 0.8
+    patience: 10
+    min_lr: 1.0e-6
+
+dataset:
+  train:
+    type: sabdab
+    summary_path: ./data/sabdab_summary_all.tsv
+    chothia_dir: ./data/all_structures/chothia
+    processed_dir: ./data/processed
+    split: train
+    exclude_id_list_path: ./data/benchmarks/rabd/RAbD58_exclude.json
+    transform:
+    - type: mask_single_cdr
+      selection: CDR3
+    - type: merge_chains
+    - type: patch_around_anchor
+  val:
+    type: sabdab
+    summary_path: ./data/sabdab_summary_all.tsv
+    chothia_dir: ./data/all_structures/chothia
+    processed_dir: ./data/processed
+    split: val
+    exclude_id_list_path: ./data/benchmarks/rabd/RAbD58_exclude.json
+    transform:
+    - type: mask_single_cdr
+      selection: CDR3
+    - type: merge_chains
+    - type: patch_around_anchor

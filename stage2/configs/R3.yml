@@ -1,0 +1,67 @@
+# v5 retrain — R3: beta_dG=3.0, HR-Rec=0.3, 30000 iters
+# Changes: (1) exclude every RAbD58 PDB from the Stage-2 pool (v4_clean)
+#          (2) move beta / HR-Rec toward the measured optimum
+#          (3) save checkpoints often so one can be chosen on dG afterwards
+model:
+  checkpoint: /home/jovyan/nca_fmAb_prior/diffab_cohesive_embed/logs_prior_ablation_v3/prior_rot_pos_2026_06_22__11_06_05_prior_rot_pos/checkpoints/100000.pt
+nca:
+  student_score: {rot_coef: 1.0, pos_coef: 1.0, seq_coef: 1.0}
+  student_temperature: 1.0
+  reference:
+    checkpoint: /home/jovyan/nca_fmAb_prior/diffab_cohesive_embed/logs_prior_ablation_v3/prior_rot_pos_2026_06_22__11_06_05_prior_rot_pos/checkpoints/100000.pt
+    relative_coef: 1.0
+  teacher:
+    beta_ctx: 1.0
+    main:
+      reward_mode: raw
+      beta_dG_scale: 3.0
+      ddaffinity_ddg: 1.0
+      far_penalty: 0.0
+      interface_clash: 0.0
+    constraints:
+      pppl_penalty: 0.0
+      dev_penalty: 0.0
+      mu_plaus: 0.0
+      mu_dev: 0.0
+      plaus: {tau_pppl: 100.0}
+      dev: {w_gravy: 0.0, tau_gravy: 10.0, w_aromaticity: 0.0, tau_aromaticity: 10.0,
+            w_abs_charge: 0.0, tau_abs_charge: 10.0, w_abs_pi7: 0.0, tau_abs_pi7: 10.0,
+            use_instability: false}
+train:
+  seed: 2026
+  batch_size: 2
+  max_iters: 30000
+  val_freq: 2000
+  max_grad_norm: 100.0
+  loss_weights: {rr_nca: 1.0, hr_rec: 0.3}
+  optimizer: {type: adam, lr: 5.0e-5, weight_decay: 0.0, beta1: 0.9, beta2: 0.999}
+  scheduler: {type: plateau, factor: 0.8, patience: 10, min_lr: 1.0e-6}
+dataset:
+  train:
+    type: nca_4tier_bank
+    csv_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/single_round_NCA/ctx_class_4tier_v4_clean.csv
+    pool_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/single_round_NCA/integrated_sample_pool.pkl
+    split: train
+    split_seed: 2026
+    val_ratio: 0.05
+    reward_mode: ddg
+    hybrid_beta: 30.0
+    lambda_sign: 0.5
+    transform:
+      - {type: mask_single_cdr, selection: H_CDR3, augmentation: false}
+      - {type: merge_chains}
+      - {type: patch_around_anchor}
+  val:
+    type: nca_4tier_bank
+    csv_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/single_round_NCA/ctx_class_4tier_v4_clean.csv
+    pool_path: /home/jovyan/nca_fmAb/diffab_cohesive_embed/data/single_round_NCA/integrated_sample_pool.pkl
+    split: val
+    split_seed: 2026
+    val_ratio: 0.05
+    reward_mode: ddg
+    hybrid_beta: 30.0
+    lambda_sign: 0.5
+    transform:
+      - {type: mask_single_cdr, selection: H_CDR3, augmentation: false}
+      - {type: merge_chains}
+      - {type: patch_around_anchor}
